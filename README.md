@@ -111,7 +111,4 @@ Strategies are evaluated using:
 
 ```bash
 ├── code_project.ipynb
-├── data/
-├── figures/
-├── results/
 └── README.md
